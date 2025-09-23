@@ -1,19 +1,105 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
 table {
     border-collapse: collapse;
-    width: 100%;
-  }
-
-  th, td {
-    border: 1px solid #333;
-    padding: 8px;
-    text-align: center;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-  }
-
-  th {
-    background-color: #f2f2f2;
-  }
-  caption{
+    margin: 20px auto;
+    width: 90%;
+    background-color: white;
+}
+caption {
     font-size: 20px;
     font-weight: bold;
-  }
+    margin-bottom: 10px;
+    color: #333;
+}
+th, td {
+    border: 1px solid #333;
+    text-align: center;
+    padding: 8px;
+}
+thead th {
+    background-color: #4CAF50;
+    color: white;
+}
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+tbody tr:hover {
+    background-color: #e0ffe0;
+}
+tfoot td {
+    background-color: #ddd;
+    font-weight: bold;
+}
+.matek {
+    background-color: #ffe0e0;
+    font-weight: bold;
+}
+
+.fizika {
+    background-color: #e0e0ff;
+    font-weight: bold;
+}
+
+.irodalom {
+    background-color: #fff0d9;
+    font-weight: bold;
+}
+
+.magyar {
+    background-color:  #cc99ff;
+    font-weight: bold;
+}
+
+.tori {
+    background-color: #d9ffd9;
+    font-weight: bold;
+}
+
+.nemet {
+    background-color: #d9f0ff;
+    font-weight: bold;
+}
+
+.tesi {
+    background-color: #fff5cc;
+    font-weight: bold;
+}
+
+.ikt {
+    background-color: #ffd9f0;
+    font-weight: bold;
+}
+
+.webprg {
+    background-color: #cce5ff;
+    font-weight: bold;
+}
+
+.asztalifejl {
+    background-color: #d1f7d1;
+    font-weight: bold;
+}
+
+.szakmaiangol {
+    background-color: #66cc99;
+    font-weight: bold;
+}
+
+.abkez {
+    background-color: #ff9966;
+    font-weight: bold;
+}
+
+.of {
+    background-color: #d6f5f5;
+    font-weight: bold;
+}
+
+.edzes {
+    background-color: #ccccff;
+    font-weight: bold;
+}
+
